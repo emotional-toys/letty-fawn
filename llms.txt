@@ -1,6 +1,6 @@
 # Letty Fawn
 
-> Letty Fawn is a mobile artificial-animal research study exploring routines, movement, gentle prompts, and long-life resilience within Cartheur Research's SMTWAA framework.
+> Letty Fawn is Cartheur Research's flagship development project for 2027 onward: a mobile artificial-animal research study exploring routines, movement, gentle prompts, and long-life resilience within the SMTWAA framework.
 
 ## Canonical source
 
@@ -10,7 +10,7 @@
 
 ## Status and scope
 
-- Status: research study under evaluation.
+- Status: Cartheur Research's flagship development project for 2027 onward; research study under evaluation.
 - Purpose: explore whether low-friction routines and gentle prompts can support movement while preserving agency, privacy, accessibility, emotional safety, physical control, misuse boundaries, and repairability.
 - Letty is not presented as an available product, certified system, therapeutic intervention, or substitute for human relationships, professional care, or clinical advice.
 - Public collaboration contact: [info@cartheur.com](mailto:info@cartheur.com).
